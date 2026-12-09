@@ -1,0 +1,65 @@
+/* brand colours and font (from the university logo) */
+:root {
+    --bs-primary: #006AB2;
+    --bs-primary-rgb: 0, 106, 178;
+    --bs-danger: #E8492A;
+    --bs-danger-rgb: 232, 73, 42;
+    --bs-link-color: #006AB2;
+    --bs-link-color-rgb: 0, 106, 178;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-body-color: #1A1A1A;
+    --bs-body-bg: #F5F7FA;
+}
+
+/* blue buttons */
+.btn-primary {
+    --bs-btn-bg: #006AB2;
+    --bs-btn-border-color: #006AB2;
+    --bs-btn-hover-bg: #005592;
+    --bs-btn-hover-border-color: #005592;
+    --bs-btn-active-bg: #004A80;
+    --bs-btn-active-border-color: #004A80;
+}
+
+/* orange buttons (cancel, delete) */
+.btn-danger {
+    --bs-btn-bg: #E8492A;
+    --bs-btn-border-color: #E8492A;
+    --bs-btn-hover-bg: #C73A1F;
+    --bs-btn-hover-border-color: #C73A1F;
+    --bs-btn-active-bg: #A8301A;
+    --bs-btn-active-border-color: #A8301A;
+}
+
+/* "Uni" in blue, "Verse" in orange */
+.brand {
+    font-weight: 700;
+    color: #006AB2;
+}
+
+.brand span {
+    color: #E8492A;
+}
+
+/* navbar brand on the blue navbar */
+.navbar .brand {
+    color: white;
+}
+
+/* cards lift slightly on hover */
+.event-card {
+    transition: transform 0.2s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* error message under an input */
+.error {
+    display: block;
+    color: #E8492A;
+    font-size: 13px;
+    margin-top: 4px;
+    min-height: 16px;
+}
