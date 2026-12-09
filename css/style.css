@@ -1,109 +1,76 @@
 /* general styling */
 body {
     font-family: 'Montserrat', sans-serif;
-    color: #1C1C1C;
-    background-color: #F7F6F4;
+    color: #263445;
+    background-color: #F7F5F0;
 }
 
 a {
-    color: #E64B22;
+    color: #1769AA;
 }
 
-/* "Uni" in black, "Verse" in orange */
+/* "Uni" in blue, "Verse" in orange */
 .brand {
     font-weight: 800;
-    color: #1C1C1C;
+    color: #1769AA;
 }
 
 .brand span {
-    color: #E64B22;
+    color: #F07845;
 }
 
 /* navigation */
 .uni-navbar {
-    background-color: #1C1C1C;
+    background-color: #F7F5F0;
+    border-bottom: 2px solid #DCD3F5;
 }
 
 .uni-navbar .brand {
-    color: white;
+    color: #1769AA;
 }
 
 .uni-navbar a {
-    color: white;
+    color: #263445;
     text-decoration: none;
     font-weight: bold;
 }
 
 .uni-navbar a:hover {
-    color: #E64B22;
+    color: #F07845;
 }
 
 /* orange buttons (main actions) */
 .btn-primary {
-    background-color: #E64B22;
-    border-color: #E64B22;
+    background-color: #F07845;
+    border-color: #F07845;
 }
 
 .btn-primary:hover {
-    background-color: #C93F1C;
-    border-color: #C93F1C;
+    background-color: #D9622F;
+    border-color: #D9622F;
 }
 
-/* dark red buttons (cancel, delete) */
+/* navy buttons (cancel, delete) */
 .btn-danger {
-    background-color: #A8301A;
-    border-color: #A8301A;
+    background-color: #263445;
+    border-color: #263445;
 }
 
 .btn-danger:hover {
-    background-color: #8A2714;
-    border-color: #8A2714;
+    background-color: #1A2431;
+    border-color: #1A2431;
 }
 
-/* orange outline when typing in an input (instead of bootstrap's blue) */
+/* blue outline when typing in an input */
 .form-control:focus {
-    border-color: #E64B22;
+    border-color: #1769AA;
     box-shadow: none;
 }
 
 /* category label on event cards */
 .category-badge {
-    background-color: #1C1C1C;
-    color: white;
+    background-color: #DCD3F5;
+    color: #263445;
 }
 
-/* orange text (e.g. "fully booked") */
-.text-orange {
-    color: #E64B22;
-}
-
-/* "continue where you left off" box in light orange (instead of bootstrap's blue) */
-.alert-info {
-    background-color: #FDEDE8;
-    border-color: #F6C3B5;
-    color: #1C1C1C;
-}
-
-/* cards lift slightly on hover */
-.event-card {
-    transition: transform 0.2s;
-}
-
-.event-card:hover {
-    transform: translateY(-5px);
-}
-
-/* error message under an input */
-.error {
-    display: block;
-    color: #E64B22;
-    font-size: 13px;
-    margin-top: 4px;
-    min-height: 16px;
-}
-
-/* footer */
-.uni-footer {
-    background-color: #1C1C1C;
-    color: white;
-}
+/*
