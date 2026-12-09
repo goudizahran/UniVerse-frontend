@@ -14,7 +14,7 @@ async function checkLogin(role) {
       credentials: "include" // send cookie
     });
 
-    // not logged in (or account deleted) -> go to login
+    // not logged in (or account deleted), go to login
     if (!res.ok) {
       window.location.href = "index.html";
       return null;
@@ -22,19 +22,19 @@ async function checkLogin(role) {
 
     const data = await res.json();
 
-    // logged in but wrong role -> go to their own home page
+    // logged in but wrong role, go to their own home page
     if (data.user.ROLE !== role) {
       window.location.href = homePage(data.user.ROLE);
       return null;
     }
 
-    // show the user's name in the navbar
-    document.getElementById("navUser").textContent = data.user.USERNAME;
+        // show the user's name in the navbar
+    document.getElementById("navUser").textContent = "hi " + data.user.USERNAME +"!";
     return data.user;
 
   } catch (err) {
     console.error(err);
-    document.getElementById("navUser").textContent = "Cannot connect to server";
+    document.getElementById("navUser").textContent = "cannot connect to server :(";
     return null;
   }
 }

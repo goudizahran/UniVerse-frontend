@@ -1,49 +1,87 @@
-/* brand colours and font (from the university logo) */
-:root {
-    --bs-primary: #006AB2;
-    --bs-primary-rgb: 0, 106, 178;
-    --bs-danger: #E8492A;
-    --bs-danger-rgb: 232, 73, 42;
-    --bs-link-color: #006AB2;
-    --bs-link-color-rgb: 0, 106, 178;
-    --bs-body-font-family: 'Poppins', sans-serif;
-    --bs-body-color: #1A1A1A;
-    --bs-body-bg: #F5F7FA;
+/* general styling */
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #1C1C1C;
+    background-color: #F7F6F4;
 }
 
-/* blue buttons */
-.btn-primary {
-    --bs-btn-bg: #006AB2;
-    --bs-btn-border-color: #006AB2;
-    --bs-btn-hover-bg: #005592;
-    --bs-btn-hover-border-color: #005592;
-    --bs-btn-active-bg: #004A80;
-    --bs-btn-active-border-color: #004A80;
+a {
+    color: #E64B22;
 }
 
-/* orange buttons (cancel, delete) */
-.btn-danger {
-    --bs-btn-bg: #E8492A;
-    --bs-btn-border-color: #E8492A;
-    --bs-btn-hover-bg: #C73A1F;
-    --bs-btn-hover-border-color: #C73A1F;
-    --bs-btn-active-bg: #A8301A;
-    --bs-btn-active-border-color: #A8301A;
-}
-
-/* "Uni" in blue, "Verse" in orange */
+/* "Uni" in black, "Verse" in orange */
 .brand {
-    font-weight: 700;
-    color: #006AB2;
+    font-weight: 800;
+    color: #1C1C1C;
 }
 
 .brand span {
-    color: #E8492A;
+    color: #E64B22;
 }
 
-/* navbar brand on the blue navbar */
-.navbar .brand {
+/* navigation */
+.uni-navbar {
+    background-color: #1C1C1C;
+}
+
+.uni-navbar .brand {
     color: white;
+}
+
+.uni-navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.uni-navbar a:hover {
+    color: #E64B22;
+}
+
+/* orange buttons (main actions) */
+.btn-primary {
+    background-color: #E64B22;
+    border-color: #E64B22;
+}
+
+.btn-primary:hover {
+    background-color: #C93F1C;
+    border-color: #C93F1C;
+}
+
+/* dark red buttons (cancel, delete) */
+.btn-danger {
+    background-color: #A8301A;
+    border-color: #A8301A;
+}
+
+.btn-danger:hover {
+    background-color: #8A2714;
+    border-color: #8A2714;
+}
+
+/* orange outline when typing in an input (instead of bootstrap's blue) */
+.form-control:focus {
+    border-color: #E64B22;
+    box-shadow: none;
+}
+
+/* category label on event cards */
+.category-badge {
+    background-color: #1C1C1C;
+    color: white;
+}
+
+/* orange text (e.g. "fully booked") */
+.text-orange {
+    color: #E64B22;
+}
+
+/* "continue where you left off" box in light orange (instead of bootstrap's blue) */
+.alert-info {
+    background-color: #FDEDE8;
+    border-color: #F6C3B5;
+    color: #1C1C1C;
 }
 
 /* cards lift slightly on hover */
@@ -58,8 +96,14 @@
 /* error message under an input */
 .error {
     display: block;
-    color: #E8492A;
+    color: #E64B22;
     font-size: 13px;
     margin-top: 4px;
     min-height: 16px;
+}
+
+/* footer */
+.uni-footer {
+    background-color: #1C1C1C;
+    color: white;
 }
