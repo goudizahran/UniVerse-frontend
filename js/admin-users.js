@@ -91,8 +91,12 @@ document.getElementById("createForm").addEventListener("submit", async (e) => {
     valid = false;
   } else usernameErr.innerText = "";
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     emailErr.innerText = "invalid email";
+    valid = false;
+  } else if (!email.toLowerCase().endsWith("@tkh.edu.eg")) {
+    // same rule as the backend: university emails only
+    emailErr.innerText = "email must end in @tkh.edu.eg";
     valid = false;
   } else emailErr.innerText = "";
 
@@ -189,8 +193,12 @@ document.getElementById("editForm").addEventListener("submit", async (e) => {
     valid = false;
   } else usernameErr.innerText = "";
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     emailErr.innerText = "invalid email";
+    valid = false;
+  } else if (!email.toLowerCase().endsWith("@tkh.edu.eg")) {
+    // same rule as the backend: university emails only
+    emailErr.innerText = "email must end in @tkh.edu.eg";
     valid = false;
   } else emailErr.innerText = "";
 
